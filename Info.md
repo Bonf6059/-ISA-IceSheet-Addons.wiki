@@ -1,0 +1,2 @@
+This mod use the vanilla expanded framework by the vanilla expanded team for a minimal part of the code the rest is vanilla code rearranged to create something new; completly xml.
+Textures are home made but I'm open to new one and translations
